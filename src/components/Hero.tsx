@@ -51,7 +51,7 @@ const Hero = () => {
               asChild
             >
               <a
-                href="https://raw.githubusercontent.com/vimalbera92/vimalbera92.github.io/refs/heads/master/resume.pdf"
+                href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
