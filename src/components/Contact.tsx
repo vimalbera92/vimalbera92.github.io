@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { Mail, Linkedin, Globe, Building2, ExternalLink } from "lucide-react";
+import { Mail, Linkedin, Github, Building2, ExternalLink } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const Contact = () => {
@@ -19,10 +19,10 @@ const Contact = () => {
       href: "https://linkedin.com/in/vimalbera92",
     },
     {
-      label: "Website",
-      value: "vimalbera.in",
-      icon: <Globe className="w-6 h-6 text-primary" />,
-      href: "https://vimalbera.in",
+      label: "GitHub",
+      value: "github.com/vimalbera92",
+      icon: <Github className="w-6 h-6 text-primary" />,
+      href: "https://github.com/vimalbera92",
     },
     {
       label: "Current Role",
