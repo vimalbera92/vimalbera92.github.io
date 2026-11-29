@@ -5,7 +5,7 @@ const About = () => {
   const { ref: sectionRef, isVisible } = useScrollAnimation();
 
   const stats = [
-    { number: "9+", label: "Years Experience" },
+    { number: "13+", label: "Years Experience" },
     { number: "8+", label: "Organizations Impacted" },
     { number: "5+", label: "Core Technologies" },
     { number: "Amazon", label: "Current Role" },
